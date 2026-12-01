@@ -75,15 +75,7 @@ The engine uses `JUDGE0_BASE_URL`, optional `JUDGE0_API_KEY` and `JUDGE0_API_HOS
 - The in-memory matchmaking queue/timer state is suitable for a single backend instance. Active battle timers and user locks are reconstructed from MongoDB on backend startup, but multi-instance deployment still needs shared queue/timer coordination (e.g. Redis) before horizontal scaling.
 - The module set has been statically inspected and combined. Backend JavaScript syntax checks passed. A frontend production build and live MongoDB, Judge0, two-user Socket.IO battle, and browser end-to-end tests require dependencies/external services/credentials and are not claimed as passed.
 ## 🚀 Live Demo
-
-[**Visit CodeVasuki – Live Website**](https://codevasuki12-6dbf1xh74-harshit-221c.vercel.app)
-
-Explore the platform:
-- [Problems](https://codevasuki12-6dbf1xh74-harshit-221c.vercel.app/problems)
-- [Leaderboard](https://codevasuki12-6dbf1xh74-harshit-221c.vercel.app/leaderboard)
-- [Contests](https://codevasuki12-6dbf1xh74-harshit-221c.vercel.app/contests)
-- [Login](https://codevasuki12-6dbf1xh74-harshit-221c.vercel.app/login)
-- [Register](https://codevasuki12-6dbf1xh74-harshit-221c.vercel.app/register)
+https://codevasuki12.vercel.app
 ## Start commands
 Backend: `cd backend && npm install && npm run dev`
 Frontend: `cd frontend && npm install && npm run dev`
